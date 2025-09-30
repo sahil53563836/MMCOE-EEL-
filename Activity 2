@@ -1,0 +1,21 @@
+// program on prediction of a lane of car eith respect to its speed.
+#include <stdio.h>
+  int main()
+  {
+  int speed ;
+  printf ("enter the speed of your car =");
+  scanf ("%d",&speed);
+  if(speed >=130)
+  {
+      printf("your car should be in first lane (L1)");
+  }
+  else if(speed >=90 && speed <130)
+  {
+      printf ("your car should in second lane (L2)");
+  }
+  else
+  {
+      printf ("your car should be in the third lane (L3)");
+  }
+    return 0;
+  }
