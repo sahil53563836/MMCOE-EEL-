@@ -1,0 +1,34 @@
+#include <stdio.h>
+int main() {
+      char Name[100];
+    printf("Name:-");
+    scanf("%s",Name);
+    char Date[100];
+    printf("Date:");
+    scanf("%s",Date);
+    char Bill_No[100];
+    printf("Bill No:");
+    scanf("%s",Bill_No);
+    char Time[100];
+    printf("Time:");
+    scanf("%s",Time);
+    printf("                                ||श्री||           \n");
+    printf ("                          PARAS STATIONERS \n");
+    printf("             main peth Pandare in front of Bhairavnath mandir\n");
+    printf("                      tal-Baramati , dist-pune, pin-413102\n ");
+    printf("                           GST NO- 294DDPB8125K1\n\n\n");
+    printf("~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~Shopping Bill~~~~~~~~~~~~~~~~~~~~~~~~~~~\n");
+    printf("Name:-%s",Name);
+    printf("                                  Date:%s",Date);
+    printf("\nBill_No:%s",Bill_No);
+    printf("                                   Time:%s",Time);
+    printf("\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n");
+    printf("Sr-No   Items               Qty           Price            Total          \n");
+    printf("1)      Ball pen            10              5                50           \n");
+    printf("2)      Scale               5               5                25           \n");
+    printf("3)      Pencil              5               8                40           \n");
+    printf("4)      Eraser              5               10               50          \n");
+    printf("~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n");
+    printf("                                               Grand Total==165           \n");
+    return 0;
+}
